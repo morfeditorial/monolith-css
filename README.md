@@ -6,8 +6,6 @@
  
 *Brutalist CSS framework in one package, featuring themable tokens, atomic utilities and ready-made components.*
  
-[![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
- 
 [Features](#features) · [Install](#install) · [Quick look](#quick-look) · [Naming](#naming) · [Theming](#theming) · [Build](#build) · [Contributing](#contributing)
  
 ---
